@@ -79,10 +79,10 @@ Explore the different games available in this repository:
 
 | Game | Description |
 |---|---|
-| Game 1 | Add game description here |
-| Game 2 | Add game description here |
-| Game 3 | Add game description here |
-| Game 4 | Add game description here |
+| Game 1 | coin toss games  |
+| Game 2 | Rock, paper, scissors games |
+| Game 3 | Number Guessing Games |
+| Game 4 | Tic Tac Toe |
 
 *More games may be added in the future!*
 
